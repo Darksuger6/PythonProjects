@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated files
+*.png
+passwords.txt
+
+# Binary files
+*.bin
+
+# System files
+.DS_Store
+Thumbs.db
